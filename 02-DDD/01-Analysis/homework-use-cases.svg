@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="370" viewBox="0 0 740 370" role="img" aria-labelledby="title description">
+  <title id="title">UML use case diagram for the homework-submission system</title>
+  <desc id="description">Pupils submit homework. Teachers list and filter submissions for assignments they teach. Pupils, teachers and the external school sign-in service participate in signing in.</desc>
+  <style>
+    text { font: 16px system-ui, sans-serif; fill: #172554; text-anchor: middle }
+    .heading { font-weight: 700 }
+    .line { fill: none; stroke: #334155; stroke-width: 2; stroke-linecap: round }
+    ellipse { fill: #e5efff; stroke: #334155; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <g id="actor" class="line">
+      <circle cy="-22" r="8"/>
+      <path d="M0 -14 V11 M-15 -6 H15 M0 11 L-12 27 M0 11 L12 27"/>
+    </g>
+  </defs>
+  <rect width="740" height="370" rx="12" fill="#f8fbff"/>
+  <rect x="155" y="30" width="430" height="308" fill="#fff" stroke="#334155" stroke-width="2"/>
+  <text x="370" y="61" class="heading">Homework-submission system</text>
+  <path d="M94 111 H233 M646 213 H507 M94 116 L250 286 M646 218 L490 286 M94 303 H233" class="line"/>
+  <ellipse cx="370" cy="111" rx="137" ry="32"/>
+  <ellipse cx="370" cy="213" rx="137" ry="32"/>
+  <ellipse cx="370" cy="303" rx="137" ry="24"/>
+  <text x="370" y="117">Submit homework</text>
+  <text x="370" y="209">List and filter submissions</text>
+  <text x="370" y="229">for an assignment</text>
+  <text x="370" y="309">Sign in</text>
+  <use href="#actor" x="75" y="110"/>
+  <use href="#actor" x="665" y="211"/>
+  <use href="#actor" x="75" y="291"/>
+  <text x="75" y="159" class="heading">Pupil</text>
+  <text x="665" y="260" class="heading">Teacher</text>
+  <text x="75" y="340" class="heading">School sign-in</text>
+  <text x="75" y="358">service</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="182" viewBox="0 0 760 182" role="img" aria-labelledby="title">
+<title id="title">Structure diagram for processing an equipment loan</title>
+<rect width="760" height="182" rx="12" fill="#f1f5f9"/>
+<g font-family="system-ui, sans-serif" fill="#172554">
+<path d="M380 63 V91 M86 91 H674" fill="none" stroke="#475569" stroke-width="1.5" />
+<rect x="274" y="19" width="212" height="44" rx="6" fill="#dbeafe" stroke="#475569"/>
+<text x="380" y="47" text-anchor="middle" font-weight="700" font-size="15">Process loan request</text>
+<path d="M86 91 V118" fill="none" stroke="#475569" stroke-width="1.5" />
+<rect x="18" y="118" width="136" height="44" rx="6" fill="#fff" stroke="#475569"/>
+<text x="86" y="146" text-anchor="middle" font-weight="400" font-size="15">Read inputs</text>
+<path d="M233 91 V118" fill="none" stroke="#475569" stroke-width="1.5" />
+<rect x="165" y="118" width="136" height="44" rx="6" fill="#fff" stroke="#475569"/>
+<text x="233" y="146" text-anchor="middle" font-weight="400" font-size="15">Validate inputs</text>
+<path d="M380 91 V118" fill="none" stroke="#475569" stroke-width="1.5" />
+<rect x="312" y="118" width="136" height="44" rx="6" fill="#fff" stroke="#475569"/>
+<text x="380" y="146" text-anchor="middle" font-weight="400" font-size="15">Find equipment</text>
+<path d="M527 91 V118" fill="none" stroke="#475569" stroke-width="1.5" />
+<rect x="459" y="118" width="136" height="44" rx="6" fill="#fff" stroke="#475569"/>
+<text x="527" y="146" text-anchor="middle" font-weight="400" font-size="15">Apply loan rules</text>
+<path d="M674 91 V118" fill="none" stroke="#475569" stroke-width="1.5" />
+<rect x="606" y="118" width="136" height="44" rx="6" fill="#fff" stroke="#475569"/>
+<text x="674" y="146" text-anchor="middle" font-weight="400" font-size="15">Display result</text>
+</g>
+</svg>
