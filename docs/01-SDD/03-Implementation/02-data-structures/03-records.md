@@ -97,5 +97,3 @@ A record:
 - is easier to maintain than several separate variables
 
 One record stores one entity. To store several pupils, use an array of records.
-
-**Next:** [Arrays of Records](04-arrays-of-records.md)

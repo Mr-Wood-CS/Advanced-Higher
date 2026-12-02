@@ -87,5 +87,3 @@ The age is converted to an integer as it is loaded. The `with` statement closes 
 ## Choosing an Appropriate Structure
 
 Parallel arrays are valid when a problem requires them, but they become difficult to manage as more related fields are added. A record keeps all the data for one entity together and is often a clearer solution.
-
-**Next:** [Records](03-records.md)

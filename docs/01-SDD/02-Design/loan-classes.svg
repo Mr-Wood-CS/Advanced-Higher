@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="406" viewBox="0 0 720 406" role="img" aria-labelledby="title">
+<title id="title">UML class diagram for school equipment loans</title>
+<rect width="720" height="406" rx="12" fill="#f1f5f9"/>
+<g font-family="system-ui, sans-serif" fill="#172554">
+<rect x="16" y="70" width="303" height="104" rx="6" fill="#fff" stroke="#475569"/>
+<text x="167.5" y="93" text-anchor="middle" font-weight="700" font-size="15">LoanDesk</text>
+<path d="M16 103 h303" fill="none" stroke="#475569" stroke-width="1.5" />
+<text x="28" y="124" text-anchor="start" font-weight="400" font-size="15">− catalogue: Equipment[]</text>
+<path d="M16 136 h303" fill="none" stroke="#475569" stroke-width="1.5" />
+<text x="28" y="156" text-anchor="start" font-weight="400" font-size="15">+ processLoanRequest(): void</text>
+<path d="M319 122 H405" fill="none" stroke="#475569" stroke-width="1.5" />
+<path d="M405 122 l-10 -5 m10 5 l-10 5" fill="none" stroke="#475569" stroke-width="1.5" />
+<text x="361" y="112" text-anchor="middle" font-weight="400" font-size="13">looks up</text>
+<rect x="405" y="16" width="299" height="219" rx="6" fill="#fff" stroke="#475569"/>
+<text x="554.5" y="39" text-anchor="middle" font-style="italic" font-weight="700" font-size="15">Equipment</text>
+<path d="M405 49 h299" fill="none" stroke="#475569" stroke-width="1.5" />
+<text x="417" y="70" text-anchor="start" font-weight="400" font-size="15">− id: String</text>
+<text x="417" y="90" text-anchor="start" font-weight="400" font-size="15">− onLoan: Boolean</text>
+<path d="M405 102 h299" fill="none" stroke="#475569" stroke-width="1.5" />
+<text x="417" y="122" text-anchor="start" font-weight="400" font-size="15">+ Equipment(id: String)</text>
+<text x="417" y="142" text-anchor="start" font-weight="400" font-size="15">+ getID(): String</text>
+<text x="417" y="162" text-anchor="start" font-weight="400" font-size="15">+ isOnLoan(): Boolean</text>
+<text x="417" y="182" text-anchor="start" font-weight="400" font-size="15">+ markOnLoan(): void</text>
+<text x="417" y="202" text-anchor="start" font-weight="400" font-size="15">+ maxLoanDays(): Integer {abstract}</text>
+<path d="M554 248 V274 H198 V298 M554 274 V298" fill="none" stroke="#475569" stroke-width="1.5" />
+<path d="M554 235 l-7 13 h14 Z" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<rect x="48" y="298" width="300" height="91" rx="6" fill="#fff" stroke="#475569"/>
+<text x="198.0" y="321" text-anchor="middle" font-weight="700" font-size="15">StandardEquipment</text>
+<path d="M48 331 h300" fill="none" stroke="#475569" stroke-width="1.5" />
+<text x="60" y="352" text-anchor="start" font-weight="400" font-size="15">+ StandardEquipment(id: String)</text>
+<text x="60" y="372" text-anchor="start" font-weight="400" font-size="15">+ maxLoanDays(): Integer</text>
+<rect x="404" y="298" width="300" height="91" rx="6" fill="#fff" stroke="#475569"/>
+<text x="554.0" y="321" text-anchor="middle" font-weight="700" font-size="15">SpecialistEquipment</text>
+<path d="M404 331 h300" fill="none" stroke="#475569" stroke-width="1.5" />
+<text x="416" y="352" text-anchor="start" font-weight="400" font-size="15">+ SpecialistEquipment(id: String)</text>
+<text x="416" y="372" text-anchor="start" font-weight="400" font-size="15">+ maxLoanDays(): Integer</text>
+</g>
+</svg>

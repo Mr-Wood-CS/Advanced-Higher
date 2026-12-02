@@ -66,5 +66,3 @@ for pupil in pupils:
 ```
 
 The algorithm compares the `score` field but swaps each complete record. The resulting array is ordered by `score` and is ready for a binary search using that same field.
-
-**Next:** [Insertion Sort](02-00-insertion-sort.md)

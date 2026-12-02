@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="276" viewBox="0 0 728 276" role="img" aria-labelledby="title">
+  <title id="title">Homework upload prototype, before and after submitting</title>
+  <style>
+    text { font: 15px system-ui, sans-serif; fill: #172554 }
+    .label { font-size: 17px; font-weight: 700 }
+    .status { font-size: 12px; fill: #475569 }
+  </style>
+  <rect width="728" height="276" rx="12" fill="#eef3f8"/>
+  <text x="20" y="32" class="label">Before submitting</text>
+  <text x="378" y="32" class="label">After submitting</text>
+  <g id="form">
+    <rect x="20" y="48" width="330" height="206" rx="8" fill="#fff" stroke="#64748b"/>
+    <text x="38" y="82" class="label">Fractions homework</text>
+    <text x="38" y="112">Homework file (PDF, up to 10 MB)</text>
+    <rect x="38" y="123" width="294" height="37" rx="4" fill="#f8fafc" stroke="#64748b"/>
+    <rect x="38" y="123" width="104" height="37" rx="4" fill="#e2e8f0" stroke="#64748b"/>
+    <text x="50" y="147">Choose file</text>
+    <text x="155" y="147">essay.pdf</text>
+    <rect x="38" y="175" width="91" height="34" rx="5" fill="#dbeafe" stroke="#64748b"/>
+    <text x="59" y="197">Submit</text>
+  </g>
+  <use href="#form" x="358"/>
+  <text x="396" y="230" class="status">Submission saved</text>
+</svg>

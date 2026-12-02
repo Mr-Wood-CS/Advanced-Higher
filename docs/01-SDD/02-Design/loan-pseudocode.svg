@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="798" viewBox="0 0 870 798" role="img" aria-labelledby="title">
+<title id="title">Numbered equipment-loan design, data flow and refinement of step 3.2</title>
+<style>
+text { font: 14px system-ui, sans-serif; fill: #172554 }
+.title { font-size: 22px; font-weight: 700 }
+.heading { font-size: 16px }
+.heading, .number { font-weight: 700 }
+</style>
+<rect width="870" height="798" rx="12" fill="#f1f5f9"/>
+<text x="24" y="37" class="title" xml:space="preserve">School equipment loans · Design pseudocode</text>
+<rect x="16" y="55" width="838" height="36" rx="5" fill="#dbeafe"/>
+<text x="28" y="79" class="heading" xml:space="preserve">Step</text>
+<text x="104" y="79" class="heading" xml:space="preserve">Top-level design</text>
+<text x="486" y="79" class="heading" xml:space="preserve">Data flow</text>
+<rect x="16" y="97" width="838" height="30" rx="5" fill="#ffffff"/>
+<text x="28" y="117" class="number" xml:space="preserve">1</text>
+<text x="104" y="117" class="" xml:space="preserve">Get the equipment ID and requested loan length</text>
+<text x="486" y="117" class="" xml:space="preserve">OUT: raw ID, raw loan length</text>
+<rect x="16" y="127" width="838" height="48" rx="5" fill="#eaf0f8"/>
+<text x="28" y="147" class="number" xml:space="preserve">2</text>
+<text x="104" y="147" class="" xml:space="preserve">Validate the request</text>
+<text x="486" y="147" class="" xml:space="preserve">IN: raw ID, raw loan length</text>
+<text x="486" y="165" class="" xml:space="preserve">OUT: validation result, equipment ID, days</text>
+<rect x="16" y="175" width="838" height="29" rx="5" fill="#ffffff"/>
+<text x="28" y="195" class="number" xml:space="preserve">3</text>
+<text x="104" y="195" class="" xml:space="preserve">IF the request is valid</text>
+<rect x="16" y="204" width="838" height="48" rx="5" fill="#eaf0f8"/>
+<text x="28" y="224" class="number" xml:space="preserve">3.1</text>
+<text x="104" y="224" class="" xml:space="preserve">    Find the equipment in the catalogue</text>
+<text x="486" y="224" class="" xml:space="preserve">IN: catalogue, equipment ID</text>
+<text x="486" y="242" class="" xml:space="preserve">OUT: matching item or NULL</text>
+<rect x="16" y="252" width="838" height="66" rx="5" fill="#ffffff"/>
+<text x="28" y="272" class="number" xml:space="preserve">3.2</text>
+<text x="104" y="272" class="" xml:space="preserve">    Decide whether to record the loan</text>
+<text x="486" y="272" class="" xml:space="preserve">IN: matching item or NULL, days</text>
+<text x="486" y="290" class="" xml:space="preserve">OUT: result message</text>
+<text x="486" y="308" class="" xml:space="preserve">IN/OUT: matching item if the loan is approved</text>
+<rect x="16" y="318" width="838" height="29" rx="5" fill="#eaf0f8"/>
+<text x="28" y="338" class="number" xml:space="preserve"></text>
+<text x="104" y="338" class="" xml:space="preserve">ELSE</text>
+<rect x="16" y="347" width="838" height="48" rx="5" fill="#ffffff"/>
+<text x="28" y="367" class="number" xml:space="preserve">3.3</text>
+<text x="104" y="367" class="" xml:space="preserve">    Set the result to the validation message</text>
+<text x="486" y="367" class="" xml:space="preserve">IN: validation result</text>
+<text x="486" y="385" class="" xml:space="preserve">OUT: result message</text>
+<rect x="16" y="395" width="838" height="29" rx="5" fill="#eaf0f8"/>
+<text x="28" y="415" class="number" xml:space="preserve"></text>
+<text x="104" y="415" class="" xml:space="preserve">END IF</text>
+<rect x="16" y="424" width="838" height="30" rx="5" fill="#ffffff"/>
+<text x="28" y="444" class="number" xml:space="preserve">4</text>
+<text x="104" y="444" class="" xml:space="preserve">Display the result message to staff</text>
+<text x="486" y="444" class="" xml:space="preserve">IN: result message</text>
+<rect x="16" y="473" width="838" height="35" rx="5" fill="#dbeafe"/>
+<text x="28" y="496" class="heading" xml:space="preserve">Refinement of step 3.2 · Decide whether to record the loan</text>
+<rect x="16" y="508" width="838" height="274" rx="5" fill="#fff"/>
+<text x="28" y="529" class="number" xml:space="preserve">3.2.1</text>
+<text x="104" y="529" class="" xml:space="preserve">IF no matching item was found</text>
+<text x="28" y="549" class="number" xml:space="preserve"></text>
+<text x="104" y="549" class="" xml:space="preserve">    Set the result to “Equipment ID not found”</text>
+<text x="28" y="569" class="number" xml:space="preserve">3.2.2</text>
+<text x="104" y="569" class="" xml:space="preserve">ELSE IF the item is already on loan</text>
+<text x="28" y="589" class="number" xml:space="preserve"></text>
+<text x="104" y="589" class="" xml:space="preserve">    Set the result to “This item is already on loan”</text>
+<text x="28" y="609" class="number" xml:space="preserve">3.2.3</text>
+<text x="104" y="609" class="" xml:space="preserve">ELSE</text>
+<text x="28" y="629" class="number" xml:space="preserve">3.2.3.1</text>
+<text x="104" y="629" class="" xml:space="preserve">    Get the maximum loan length for this item</text>
+<text x="28" y="649" class="number" xml:space="preserve">3.2.3.2</text>
+<text x="104" y="649" class="" xml:space="preserve">    IF the requested days exceed that limit</text>
+<text x="28" y="669" class="number" xml:space="preserve"></text>
+<text x="104" y="669" class="" xml:space="preserve">        Set the result to a message stating the limit</text>
+<text x="28" y="689" class="number" xml:space="preserve"></text>
+<text x="104" y="689" class="" xml:space="preserve">    ELSE</text>
+<text x="28" y="709" class="number" xml:space="preserve">3.2.3.3</text>
+<text x="104" y="709" class="" xml:space="preserve">        Mark the item as on loan</text>
+<text x="28" y="729" class="number" xml:space="preserve"></text>
+<text x="104" y="729" class="" xml:space="preserve">        Set the result to a confirmation with the equipment ID</text>
+<text x="28" y="749" class="number" xml:space="preserve"></text>
+<text x="104" y="749" class="" xml:space="preserve">    END IF</text>
+<text x="28" y="769" class="number" xml:space="preserve"></text>
+<text x="104" y="769" class="" xml:space="preserve">END IF</text>
+</svg>

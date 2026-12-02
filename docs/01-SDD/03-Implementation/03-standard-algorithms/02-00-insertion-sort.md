@@ -119,5 +119,3 @@ The `score` field is compared, but the complete `PupilRecord` is shifted and ins
 | Largest unsorted value moves to the end after a pass | Sorted section grows from the beginning |
 
 Both algorithms produce sorted data suitable for binary search.
-
-**Next:** [Binary Search](03-00-binary-search.md)

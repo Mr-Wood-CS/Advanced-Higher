@@ -85,5 +85,3 @@ Later in the course, the whole record can be moved during a sort or returned fro
 | Related data is split across several arrays | Related data is kept in one record |
 | Matching indexes must remain synchronised | The complete record moves as one element |
 | Becomes harder to manage as fields are added | Easier to extend with additional fields |
-
-**Next:** [Two-Dimensional Arrays](05-2d-arrays.md)

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="934" height="418" viewBox="0 0 934 418" role="img" aria-labelledby="title">
+<title id="title">Singly linked list insert</title>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#334e70"/></marker></defs>
+<style>text{font:14px system-ui,sans-serif;fill:#15243a;text-anchor:middle}.heading{font-weight:700}.address{font-size:13px}.link{fill:none;stroke:#334e70;stroke-width:1.7;marker-end:url(#arrow)}</style>
+<rect width="934" height="418" rx="12" fill="#f8fbff"/>
+<rect x="20" y="17" width="72" height="27" rx="5" fill="#e5efff"/>
+<text x="56" y="35" class="heading">Before</text>
+<g transform="translate(0 42)">
+<text x="106" y="137" class="heading">HEAD</text>
+<path d="M129 132 H150" class="link"/>
+<path d="M784 131 H805" class="link"/>
+<text x="828" y="136" class="heading">NULL</text>
+<rect x="150" y="79" width="142" height="63" rx="6" fill="#e5efff" stroke="#49617d"/>
+<text x="221.0" y="96" class="address">Address 120</text>
+<text x="221.0" y="114" class="heading">Book</text>
+<path d="M150 119 H292" stroke="#49617d"/>
+<text x="221.0" y="135" class="address">Next 450</text>
+<path d="M292 126 L314 96" class="link"/>
+<rect x="314" y="79" width="142" height="63" rx="6" fill="#e5efff" stroke="#49617d"/>
+<text x="385.0" y="96" class="address">Address 450</text>
+<text x="385.0" y="114" class="heading">Pencil</text>
+<path d="M314 119 H456" stroke="#49617d"/>
+<text x="385.0" y="135" class="address">Next 230</text>
+<path d="M456 126 L478 96" class="link"/>
+<rect x="478" y="79" width="142" height="63" rx="6" fill="#e5efff" stroke="#49617d"/>
+<text x="549.0" y="96" class="address">Address 230</text>
+<text x="549.0" y="114" class="heading">Paper</text>
+<path d="M478 119 H620" stroke="#49617d"/>
+<text x="549.0" y="135" class="address">Next 610</text>
+<path d="M620 126 L642 96" class="link"/>
+<rect x="642" y="79" width="142" height="63" rx="6" fill="#e5efff" stroke="#49617d"/>
+<text x="713.0" y="96" class="address">Address 610</text>
+<text x="713.0" y="114" class="heading">Ruler</text>
+<path d="M642 119 H784" stroke="#49617d"/>
+<text x="713.0" y="135" class="address">Next NULL</text>
+</g>
+<rect x="20" y="220" width="72" height="27" rx="5" fill="#e5efff"/>
+<text x="56" y="238" class="heading">After</text>
+<g transform="translate(0 96)">
+<text x="24" y="286" class="heading">HEAD</text>
+<path d="M47 281 H68" class="link"/>
+<path d="M866 280 H887" class="link"/>
+<text x="910" y="285" class="heading">NULL</text>
+<rect x="68" y="228" width="142" height="63" rx="6" fill="#e5efff" stroke="#49617d"/>
+<text x="139.0" y="245" class="address">Address 120</text>
+<text x="139.0" y="263" class="heading">Book</text>
+<path d="M68 268 H210" stroke="#49617d"/>
+<text x="139.0" y="284" class="address">Next 450</text>
+<path d="M210 275 L232 245" class="link"/>
+<rect x="232" y="228" width="142" height="63" rx="6" fill="#e5efff" stroke="#49617d"/>
+<text x="303.0" y="245" class="address">Address 450</text>
+<text x="303.0" y="263" class="heading">Pencil</text>
+<path d="M232 268 H374" stroke="#49617d"/>
+<text x="303.0" y="284" class="address">Next 230</text>
+<path d="M374 275 L396 245" class="link"/>
+<rect x="396" y="228" width="142" height="63" rx="6" fill="#d7f3e4" stroke="#287252"/>
+<text x="467.0" y="245" class="address">Address 230</text>
+<text x="467.0" y="263" class="heading">Paper</text>
+<path d="M396 268 H538" stroke="#287252"/>
+<text x="467.0" y="284" class="address">Next 555</text>
+<path d="M538 275 L560 245" class="link"/>
+<rect x="560" y="228" width="142" height="63" rx="6" fill="#d7f3e4" stroke="#287252"/>
+<text x="631.0" y="245" class="address">Address 555</text>
+<text x="631.0" y="263" class="heading">Folder</text>
+<path d="M560 268 H702" stroke="#287252"/>
+<text x="631.0" y="284" class="address">Next 610</text>
+<path d="M702 275 L724 245" class="link"/>
+<rect x="724" y="228" width="142" height="63" rx="6" fill="#e5efff" stroke="#49617d"/>
+<text x="795.0" y="245" class="address">Address 610</text>
+<text x="795.0" y="263" class="heading">Ruler</text>
+<path d="M724 268 H866" stroke="#49617d"/>
+<text x="795.0" y="284" class="address">Next NULL</text>
+</g>
+</svg>

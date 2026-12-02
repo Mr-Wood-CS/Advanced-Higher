@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="351" viewBox="0 0 500 351" role="img" aria-labelledby="title">
+<title id="title">Wireframe of the school equipment loan form</title>
+<rect width="500" height="351" rx="12" fill="#f1f5f9"/>
+<g font-family="system-ui, sans-serif" fill="#172554">
+<rect x="18" y="16" width="464" height="319" rx="6" fill="#fff" stroke="#475569"/>
+<text x="42" y="51" text-anchor="start" font-weight="700" font-size="21">Record an equipment loan</text>
+<text x="42" y="86" text-anchor="start" font-weight="600" font-size="15">Equipment ID (input)</text>
+<rect x="42" y="97" width="416" height="34" rx="6" fill="#fff" stroke="#475569"/>
+<text x="53" y="119" text-anchor="start" font-weight="400" font-size="15">CAM-04</text>
+<text x="42" y="155" text-anchor="start" font-weight="600" font-size="15">Loan length in days (input)</text>
+<rect x="42" y="166" width="416" height="34" rx="6" fill="#fff" stroke="#475569"/>
+<text x="53" y="188" text-anchor="start" font-weight="400" font-size="15">2</text>
+<text x="42" y="222" text-anchor="start" font-weight="400" font-size="14">Validation message, if needed</text>
+<rect x="42" y="236" width="164" height="36" rx="6" fill="#dbeafe" stroke="#475569"/>
+<text x="124" y="259" text-anchor="middle" font-weight="700" font-size="15">Record loan</text>
+<rect x="42" y="283" width="416" height="34" rx="6" fill="#f1f5f9" stroke="#475569"/>
+<text x="53" y="305" text-anchor="start" font-weight="400" font-size="15">Result: Loan recorded for CAM-04.</text>
+</g>
+</svg>
